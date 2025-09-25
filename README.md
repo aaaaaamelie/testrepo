@@ -1,3 +1,4 @@
+![CI](https://github.com/stuycs-k/apcsa-stuy-2025-2026-ap1-lab02-mymethods-T-AP1L02/actions/workflows/ci.yml/badge.svg)
 # APCS1-Lab02
 
 You must write three methods, and write many tests for each. Do not forget to test empty strings where appropriate.
