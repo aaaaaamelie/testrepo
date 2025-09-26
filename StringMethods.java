@@ -1,13 +1,24 @@
 public class StringMethods{
 
-  //return the index of s that contains the first occurence of target, 
-  //or -1 if it is not present. 
+  //return the index of s that contains the first occurence of target,
+  //or -1 if it is not present.
   //precondition s and target both have length > 0
   //Do not use indexOf() or similar.
   public static int myIndexOf(String s, String target){
-    return 0;
+    boolean foundMatch = true;
+    for (int i = 0; i < s.length() - target.length(); i++) {
+      for (int j = 0; j < target.length(); j++) {
+        if (s.charAt(i + j) != target.charAt(j)) {
+          foundMatch = false;
+        }
+      }
+      if (foundMatch = true) {
+        return i;
+      }
+    }
+    return -1;
   }
-  
+
   //return 0 if the strings are equal
   //return a positive number if other is less than s
   //return a negative number if other is greater than s
